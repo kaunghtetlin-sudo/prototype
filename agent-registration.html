@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#eef3f9">
+    <title>Agent registration | Myanmar Industrial Port</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="page">
+      <section class="registration-card" aria-labelledby="registration-title">
+        <img
+          class="brand"
+          src="assets/logo.png"
+          alt="Myanmar Industrial Port"
+        >
+
+        <div class="divider" aria-hidden="true"></div>
+
+        <h1 id="registration-title">Register for Agent account</h1>
+
+        <form class="registration-form" action="#" method="post">
+          <div class="field">
+            <label for="agent-name">Agent name:</label>
+            <input
+              id="agent-name"
+              name="agent_name"
+              type="text"
+              autocomplete="name"
+              placeholder="Enter your agent name"
+              required
+            >
+          </div>
+
+          <div class="field">
+            <label for="agent-card-number">Agent card number:</label>
+            <input
+              id="agent-card-number"
+              name="agent_card_number"
+              type="text"
+              autocomplete="off"
+              placeholder="Enter your agent card number"
+              required
+            >
+          </div>
+
+          <div class="field">
+            <label for="viber-phone">Viber phone:</label>
+            <input
+              id="viber-phone"
+              name="viber_phone"
+              type="tel"
+              autocomplete="tel"
+              placeholder="Enter your Viber phone number"
+              required
+            >
+          </div>
+
+          <div class="field">
+            <label for="registration-password">Password:</label>
+            <input
+              id="registration-password"
+              name="password"
+              type="password"
+              autocomplete="new-password"
+              placeholder="Create a password"
+              required
+            >
+          </div>
+
+          <div class="field field--wide">
+            <label for="address">Address:</label>
+            <textarea
+              id="address"
+              name="address"
+              autocomplete="street-address"
+              placeholder="Enter your address"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit">Register</button>
+        </form>
+
+        <p class="registration-footer">Already registered? <a href="index.html">Sign in</a></p>
+      </section>
+    </main>
+  </body>
+</html>
