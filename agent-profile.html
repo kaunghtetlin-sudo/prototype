@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#eef3f9">
+    <title>Agent profile | Myanmar Industrial Port</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="profile-page">
+      <aside class="profile-sidebar">
+        <a class="sidebar-brand" href="index.html" aria-label="Myanmar Industrial Port home">
+          <img src="assets/logo.png" alt="Myanmar Industrial Port">
+        </a>
+        <p class="sidebar-label">AGENT PORTAL</p>
+        <nav class="sidebar-nav" aria-label="Agent navigation">
+          <a class="sidebar-link sidebar-link--active" href="agent-profile.html" aria-current="page">Agent Profile</a>
+          <a class="sidebar-link" href="import-delivery.html">Import Delivery</a>
+          <a class="sidebar-link" href="export-receiving.html">Export Receiving</a>
+        </nav>
+        <a class="sidebar-signout" href="index.html">Sign out</a>
+      </aside>
+
+      <main class="profile-content">
+        <header class="profile-page-heading">
+          <p>AGENT ACCOUNT</p>
+          <h1>Agent Profile</h1>
+        </header>
+
+        <section class="profile-card" aria-labelledby="profile-title">
+          <div class="profile-body">
+            <div class="profile-details">
+              <div class="profile-heading">
+                <div class="agent-avatar" aria-hidden="true">AK</div>
+                <div>
+                  <p class="profile-eyebrow">Agent account</p>
+                  <h2 id="profile-title">Aung Ko</h2>
+                </div>
+              </div>
+
+              <dl class="details-list">
+                <div class="detail-row">
+                  <dt>Agent card number</dt>
+                  <dd>AGT-2026-0148</dd>
+                </div>
+                <div class="detail-row">
+                  <dt>Viber phone</dt>
+                  <dd>+95 9 123 456 789</dd>
+                </div>
+                <div class="detail-row detail-row--wide">
+                  <dt>Email</dt>
+                  <dd>aungko@example.com</dd>
+                </div>
+                <div class="detail-row detail-row--wide">
+                  <dt>Address</dt>
+                  <dd>No. 18, Strand Road, Yangon, Myanmar</dd>
+                </div>
+              </dl>
+
+              <a class="edit-profile" href="agent-registration.html">Edit profile</a>
+            </div>
+
+            <aside class="qr-panel" id="agent-qr" aria-label="Agent QR code">
+              <p class="qr-title">Agent QR code</p>
+              <div class="qr-frame">
+                <img
+                  src="assets/agent-profile-qr.png"
+                  alt="QR code for Aung Ko, agent card AGT-2026-0148"
+                >
+              </div>
+              <p class="qr-name">Aung Ko</p>
+              <p class="qr-card">AGT-2026-0148</p>
+            </aside>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
